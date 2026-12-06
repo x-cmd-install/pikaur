@@ -14,11 +14,11 @@ x install pikaur
 
 ## Code insight
 
-Total: **16,943** lines of code across **105** files in the top 5 languages.
+Total: **16,860** lines of code across **106** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 15,778 | 715 | 2,502 | 93 |
+| Python | 15,695 | 712 | 2,502 | 94 |
 | Sh | 363 | 32 | 62 | 8 |
 | Toml | 308 | 15 | 35 | 1 |
 | Fish | 219 | 35 | 42 | 2 |
@@ -32,27 +32,27 @@ Total: **16,943** lines of code across **105** files in the top 5 languages.
 ## Release
 
 - **Latest**: `1.34` (2026-09-10)
-- **Last commit**: 2026-10-12
+- **Last commit**: 2026-12-06
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 957 · **Forks**: 93 · **Open issues**: 676 · **Contributors**: 79
+- **Stars**: 958 · **Forks**: 94 · **Open issues**: 676 · **Contributors**: 81
 
 ## Totals (cumulative)
 
-- **Releases**: 72 · **Merged PRs**: 195 · **Open PRs**: 1 · **Closed issues**: 626 · **Open issues**: 50 · **Commits**: 3175
+- **Releases**: 72 · **Merged PRs**: 197 · **Open PRs**: 3 · **Closed issues**: 627 · **Open issues**: 49 · **Commits**: 3180
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-06 | 0 | 0 | 1 | 2 | 1 | 9 |
-| 90d | 2026-09-06 | 1 | 1 | 1 | 3 | 1 | 14 |
-| last180d | 2026-06-08 | 1 | 2 | 1 | 7 | 2 | 36 |
-| 360d | 2025-12-10 | 3 | 4 | 1 | 14 | 4 | 58 |
-| last720d | 2024-12-15 | 7 | 13 | 1 | 42 | 10 | 143 |
+| 30d | 2026-11-06 | 0 | 1 | 3 | 0 | 1 | 5 |
+| last60d | 2026-10-07 | 0 | 2 | 3 | 2 | 1 | 5 |
+| 90d | 2026-09-07 | 1 | 2 | 3 | 2 | 1 | 14 |
+| last180d | 2026-06-09 | 1 | 4 | 3 | 7 | 2 | 41 |
+| 360d | 2025-12-11 | 3 | 6 | 3 | 15 | 3 | 59 |
+| last720d | 2024-12-16 | 7 | 15 | 3 | 42 | 9 | 148 |
 
 ## Release assets
 
@@ -69,4 +69,4 @@ Install metadata for pikaur lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:44:34Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:35:01Z._
