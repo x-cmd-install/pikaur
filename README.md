@@ -14,15 +14,25 @@ x install pikaur
 
 ## Code insight
 
-Total: **16,860** lines of code across **106** files in the top 5 languages.
+Total: **16,904** lines of code across **106** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 15,695 | 712 | 2,502 | 94 |
-| Sh | 363 | 32 | 62 | 8 |
+| Python | 15,733 | 711 | 2,503 | 94 |
+| Sh | 364 | 32 | 63 | 8 |
 | Toml | 308 | 15 | 35 | 1 |
 | Fish | 219 | 35 | 42 | 2 |
-| Makefile | 164 | 38 | 36 | 1 |
+| Makefile | 169 | 38 | 38 | 1 |
+
+## OpenSSF Scorecard
+
+Overall score: **3.4 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (0/10) — Found 2/30 approved changesets -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
 
@@ -32,27 +42,27 @@ Total: **16,860** lines of code across **106** files in the top 5 languages.
 ## Release
 
 - **Latest**: `1.34` (2026-09-10)
-- **Last commit**: 2026-12-06
+- **Last commit**: 2026-12-08
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 958 · **Forks**: 94 · **Open issues**: 676 · **Contributors**: 81
+- **Stars**: 958 · **Forks**: 95 · **Open issues**: 676 · **Contributors**: 81
 
 ## Totals (cumulative)
 
-- **Releases**: 72 · **Merged PRs**: 197 · **Open PRs**: 3 · **Closed issues**: 627 · **Open issues**: 49 · **Commits**: 3180
+- **Releases**: 72 · **Merged PRs**: 200 · **Open PRs**: 3 · **Closed issues**: 629 · **Open issues**: 47 · **Commits**: 3195
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 1 | 3 | 0 | 1 | 5 |
-| last60d | 2026-10-07 | 0 | 2 | 3 | 2 | 1 | 5 |
-| 90d | 2026-09-07 | 1 | 2 | 3 | 2 | 1 | 14 |
-| last180d | 2026-06-09 | 1 | 4 | 3 | 7 | 2 | 41 |
-| 360d | 2025-12-11 | 3 | 6 | 3 | 15 | 3 | 59 |
-| last720d | 2024-12-16 | 7 | 15 | 3 | 42 | 9 | 148 |
+| 30d | 2026-11-09 | 0 | 4 | 3 | 0 | 1 | 20 |
+| last60d | 2026-10-10 | 0 | 5 | 3 | 2 | 1 | 20 |
+| 90d | 2026-09-10 | 1 | 5 | 3 | 2 | 1 | 29 |
+| last180d | 2026-06-12 | 1 | 7 | 3 | 7 | 2 | 56 |
+| 360d | 2025-12-14 | 3 | 9 | 3 | 16 | 2 | 74 |
+| last720d | 2024-12-19 | 6 | 17 | 3 | 43 | 8 | 153 |
 
 ## Release assets
 
@@ -69,4 +79,4 @@ Install metadata for pikaur lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:35:01Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:31:50Z._
