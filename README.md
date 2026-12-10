@@ -14,11 +14,11 @@ x install pikaur
 
 ## Code insight
 
-Total: **16,904** lines of code across **106** files in the top 5 languages.
+Total: **16,993** lines of code across **106** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 15,733 | 711 | 2,503 | 94 |
+| Python | 15,822 | 712 | 2,513 | 94 |
 | Sh | 364 | 32 | 63 | 8 |
 | Toml | 308 | 15 | 35 | 1 |
 | Fish | 219 | 35 | 42 | 2 |
@@ -42,7 +42,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `1.34` (2026-09-10)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-10
 - **Assets in release**: 1
 
 ## Popularity
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 72 · **Merged PRs**: 200 · **Open PRs**: 3 · **Closed issues**: 629 · **Open issues**: 47 · **Commits**: 3195
+- **Releases**: 72 · **Merged PRs**: 202 · **Open PRs**: 2 · **Closed issues**: 636 · **Open issues**: 40 · **Commits**: 3200
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 4 | 3 | 0 | 1 | 20 |
-| last60d | 2026-10-10 | 0 | 5 | 3 | 2 | 1 | 20 |
-| 90d | 2026-09-10 | 1 | 5 | 3 | 2 | 1 | 29 |
-| last180d | 2026-06-12 | 1 | 7 | 3 | 7 | 2 | 56 |
-| 360d | 2025-12-14 | 3 | 9 | 3 | 16 | 2 | 74 |
-| last720d | 2024-12-19 | 6 | 17 | 3 | 43 | 8 | 153 |
+| 30d | 2026-11-10 | 0 | 6 | 2 | 0 | 1 | 25 |
+| last60d | 2026-10-11 | 0 | 7 | 2 | 2 | 1 | 25 |
+| 90d | 2026-09-11 | 0 | 7 | 2 | 2 | 1 | 34 |
+| last180d | 2026-06-13 | 1 | 9 | 2 | 8 | 1 | 61 |
+| 360d | 2025-12-15 | 3 | 11 | 2 | 17 | 1 | 79 |
+| last720d | 2024-12-20 | 5 | 19 | 2 | 45 | 6 | 147 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for pikaur lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:31:50Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:04:26Z._
