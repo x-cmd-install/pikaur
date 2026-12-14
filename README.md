@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 6 | 3 | 0 | 1 | 28 |
-| last60d | 2026-10-14 | 0 | 7 | 3 | 2 | 1 | 28 |
-| 90d | 2026-09-14 | 0 | 7 | 3 | 2 | 1 | 37 |
-| last180d | 2026-06-16 | 1 | 9 | 3 | 8 | 1 | 64 |
-| 360d | 2025-12-18 | 3 | 11 | 3 | 17 | 1 | 82 |
-| last720d | 2024-12-23 | 5 | 19 | 3 | 43 | 6 | 150 |
+| 30d | 2026-11-14 | 0 | 6 | 3 | 0 | 1 | 28 |
+| last60d | 2026-10-15 | 0 | 7 | 3 | 2 | 1 | 28 |
+| 90d | 2026-09-15 | 0 | 7 | 3 | 2 | 1 | 37 |
+| last180d | 2026-06-17 | 1 | 9 | 3 | 8 | 1 | 64 |
+| 360d | 2025-12-19 | 3 | 11 | 3 | 17 | 1 | 82 |
+| last720d | 2024-12-24 | 5 | 19 | 3 | 43 | 6 | 145 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for pikaur lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:25:47Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T13:57:41Z._
