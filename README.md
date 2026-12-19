@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `1.34` (2026-09-10)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-19
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 958 · **Forks**: 95 · **Open issues**: 677 · **Contributors**: 81
+- **Stars**: 958 · **Forks**: 96 · **Open issues**: 677 · **Contributors**: 82
 
 ## Totals (cumulative)
 
-- **Releases**: 72 · **Merged PRs**: 203 · **Open PRs**: 2 · **Closed issues**: 638 · **Open issues**: 39 · **Commits**: 3215
+- **Releases**: 72 · **Merged PRs**: 207 · **Open PRs**: 2 · **Closed issues**: 638 · **Open issues**: 39 · **Commits**: 3219
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 7 | 2 | 0 | 1 | 40 |
-| last60d | 2026-10-19 | 0 | 7 | 2 | 3 | 1 | 40 |
-| 90d | 2026-09-19 | 0 | 8 | 2 | 3 | 1 | 49 |
-| last180d | 2026-06-21 | 1 | 10 | 2 | 8 | 1 | 76 |
-| 360d | 2025-12-23 | 3 | 12 | 2 | 18 | 1 | 94 |
-| last720d | 2024-12-28 | 5 | 20 | 2 | 45 | 5 | 154 |
+| 30d | 2026-11-19 | 0 | 11 | 2 | 0 | 1 | 44 |
+| last60d | 2026-10-20 | 0 | 11 | 2 | 3 | 1 | 44 |
+| 90d | 2026-09-20 | 0 | 12 | 2 | 3 | 1 | 53 |
+| last180d | 2026-06-22 | 1 | 14 | 2 | 8 | 1 | 80 |
+| 360d | 2025-12-24 | 3 | 16 | 2 | 18 | 1 | 98 |
+| last720d | 2024-12-29 | 5 | 24 | 2 | 45 | 5 | 158 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for pikaur lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:12:41Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:03:51Z._
