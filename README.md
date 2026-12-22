@@ -24,16 +24,6 @@ Total: **17,083** lines of code across **106** files in the top 5 languages.
 | Fish | 219 | 35 | 42 | 2 |
 | Makefile | 169 | 38 | 38 | 1 |
 
-## OpenSSF Scorecard
-
-Overall score: **3.4 / 10**
-
-Lowest-scoring checks:
-
-- **Code-Review** (0/10) — Found 2/30 approved changesets -- score normalized to 0
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-
 ## Source
 
 - **Upstream**: <https://github.com/actionless/pikaur>
@@ -57,12 +47,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 11 | 2 | 0 | 1 | 44 |
-| last60d | 2026-10-22 | 0 | 11 | 2 | 2 | 1 | 44 |
-| 90d | 2026-09-22 | 0 | 12 | 2 | 3 | 1 | 53 |
-| last180d | 2026-06-24 | 1 | 14 | 2 | 8 | 1 | 80 |
-| 360d | 2025-12-26 | 3 | 16 | 2 | 18 | 1 | 97 |
-| last720d | 2024-12-31 | 5 | 24 | 2 | 45 | 4 | 156 |
+| 30d | 2026-11-22 | 0 | 11 | 2 | 0 | 1 | 44 |
+| last60d | 2026-10-23 | 0 | 11 | 2 | 2 | 1 | 44 |
+| 90d | 2026-09-23 | 0 | 12 | 2 | 3 | 1 | 53 |
+| last180d | 2026-06-25 | 1 | 14 | 2 | 8 | 1 | 80 |
+| 360d | 2025-12-27 | 3 | 16 | 2 | 18 | 1 | 97 |
+| last720d | 2025-01-01 | 5 | 24 | 2 | 45 | 4 | 156 |
 
 ## Release assets
 
@@ -79,4 +69,4 @@ Install metadata for pikaur lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:29:50Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:46:42Z._
