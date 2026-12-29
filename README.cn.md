@@ -24,6 +24,16 @@ x install pikaur
 | Fish | 219 | 35 | 42 | 2 |
 | Makefile | 167 | 38 | 38 | 1 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **3.4 / 10**
+
+评分最低的几项:
+
+- **Code-Review** (0/10) — Found 2/30 approved changesets -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/actionless/pikaur>
@@ -37,22 +47,22 @@ x install pikaur
 
 ## 流行度
 
-- **Star**: 958 · **Fork**: 99 · **开放 issue**: 677 · **贡献者**: 84
+- **Star**: 959 · **Fork**: 101 · **开放 issue**: 677 · **贡献者**: 84
 
 ## 累计统计
 
-- **发布数**: 72 · **已合并 PR**: 211 · **开放 PR**: 3 · **已关闭 issue**: 639 · **开放 issue**: 38 · **提交数**: 3253
+- **发布数**: 72 · **已合并 PR**: 211 · **开放 PR**: 5 · **已关闭 issue**: 639 · **开放 issue**: 38 · **提交数**: 3253
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 15 | 3 | 1 | 0 | 78 |
-| last60d | 2026-10-29 | 0 | 15 | 3 | 2 | 0 | 78 |
-| 90d | 2026-09-29 | 0 | 16 | 3 | 4 | 0 | 87 |
-| last180d | 2026-07-01 | 1 | 18 | 3 | 9 | 0 | 114 |
-| 360d | 2026-01-02 | 3 | 20 | 3 | 18 | 0 | 131 |
-| last720d | 2025-01-07 | 5 | 28 | 3 | 45 | 3 | 187 |
+| 30d | 2026-11-29 | 0 | 15 | 5 | 1 | 0 | 78 |
+| last60d | 2026-10-30 | 0 | 15 | 5 | 2 | 0 | 78 |
+| 90d | 2026-09-30 | 0 | 16 | 5 | 4 | 0 | 87 |
+| last180d | 2026-07-02 | 1 | 18 | 5 | 9 | 0 | 114 |
+| 360d | 2026-01-03 | 3 | 20 | 5 | 18 | 0 | 131 |
+| last720d | 2025-01-08 | 5 | 28 | 5 | 45 | 3 | 187 |
 
 ## Release 资产
 
@@ -69,4 +79,4 @@ pikaur 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261228.yml` · 2026-12-28T06:12:05Z._
+_数据快照: `data/card/261229.yml` · 2026-12-29T07:14:43Z._

@@ -24,6 +24,16 @@ Total: **17,424** lines of code across **108** files in the top 5 languages.
 | Fish | 219 | 35 | 42 | 2 |
 | Makefile | 167 | 38 | 38 | 1 |
 
+## OpenSSF Scorecard
+
+Overall score: **3.4 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (0/10) — Found 2/30 approved changesets -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## Source
 
 - **Upstream**: <https://github.com/actionless/pikaur>
@@ -37,22 +47,22 @@ Total: **17,424** lines of code across **108** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 958 · **Forks**: 99 · **Open issues**: 677 · **Contributors**: 84
+- **Stars**: 959 · **Forks**: 101 · **Open issues**: 677 · **Contributors**: 84
 
 ## Totals (cumulative)
 
-- **Releases**: 72 · **Merged PRs**: 211 · **Open PRs**: 3 · **Closed issues**: 639 · **Open issues**: 38 · **Commits**: 3253
+- **Releases**: 72 · **Merged PRs**: 211 · **Open PRs**: 5 · **Closed issues**: 639 · **Open issues**: 38 · **Commits**: 3253
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 15 | 3 | 1 | 0 | 78 |
-| last60d | 2026-10-29 | 0 | 15 | 3 | 2 | 0 | 78 |
-| 90d | 2026-09-29 | 0 | 16 | 3 | 4 | 0 | 87 |
-| last180d | 2026-07-01 | 1 | 18 | 3 | 9 | 0 | 114 |
-| 360d | 2026-01-02 | 3 | 20 | 3 | 18 | 0 | 131 |
-| last720d | 2025-01-07 | 5 | 28 | 3 | 45 | 3 | 187 |
+| 30d | 2026-11-29 | 0 | 15 | 5 | 1 | 0 | 78 |
+| last60d | 2026-10-30 | 0 | 15 | 5 | 2 | 0 | 78 |
+| 90d | 2026-09-30 | 0 | 16 | 5 | 4 | 0 | 87 |
+| last180d | 2026-07-02 | 1 | 18 | 5 | 9 | 0 | 114 |
+| 360d | 2026-01-03 | 3 | 20 | 5 | 18 | 0 | 131 |
+| last720d | 2025-01-08 | 5 | 28 | 5 | 45 | 3 | 187 |
 
 ## Release assets
 
@@ -69,4 +79,4 @@ Install metadata for pikaur lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:12:05Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:14:42Z._
