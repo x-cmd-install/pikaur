@@ -14,11 +14,11 @@ x install pikaur
 
 ## Code insight
 
-Total: **17,424** lines of code across **108** files in the top 5 languages.
+Total: **17,509** lines of code across **108** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 16,267 | 716 | 2,584 | 96 |
+| Python | 16,352 | 717 | 2,608 | 96 |
 | Sh | 355 | 32 | 62 | 8 |
 | Toml | 312 | 26 | 36 | 1 |
 | Fish | 219 | 35 | 42 | 2 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `1.34` (2026-09-10)
-- **Last commit**: 2026-12-27
+- **Last commit**: 2026-12-29
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 959 · **Forks**: 101 · **Open issues**: 677 · **Contributors**: 84
+- **Stars**: 959 · **Forks**: 103 · **Open issues**: 677 · **Contributors**: 85
 
 ## Totals (cumulative)
 
-- **Releases**: 72 · **Merged PRs**: 211 · **Open PRs**: 5 · **Closed issues**: 639 · **Open issues**: 38 · **Commits**: 3253
+- **Releases**: 72 · **Merged PRs**: 212 · **Open PRs**: 4 · **Closed issues**: 640 · **Open issues**: 37 · **Commits**: 3270
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 15 | 5 | 1 | 0 | 78 |
-| last60d | 2026-10-30 | 0 | 15 | 5 | 2 | 0 | 78 |
-| 90d | 2026-09-30 | 0 | 16 | 5 | 4 | 0 | 87 |
-| last180d | 2026-07-02 | 1 | 18 | 5 | 9 | 0 | 114 |
-| 360d | 2026-01-03 | 3 | 20 | 5 | 18 | 0 | 131 |
-| last720d | 2025-01-08 | 5 | 28 | 5 | 45 | 3 | 187 |
+| 30d | 2026-11-30 | 0 | 16 | 4 | 1 | 0 | 95 |
+| last60d | 2026-10-31 | 0 | 16 | 4 | 2 | 0 | 95 |
+| 90d | 2026-10-01 | 0 | 17 | 4 | 4 | 0 | 104 |
+| last180d | 2026-07-03 | 1 | 19 | 4 | 9 | 0 | 131 |
+| 360d | 2026-01-04 | 3 | 21 | 4 | 18 | 0 | 148 |
+| last720d | 2025-01-09 | 5 | 29 | 4 | 45 | 3 | 204 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for pikaur lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:14:42Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:14:01Z._
