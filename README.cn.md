@@ -14,23 +14,23 @@ x install pikaur
 
 ## 代码洞察
 
-合计: **17,509** 行代码（覆盖前 5 种语言、共 **108** 个文件）。
+合计: **17,575** 行代码（覆盖前 5 种语言、共 **108** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 16,352 | 717 | 2,608 | 96 |
+| Python | 16,407 | 718 | 2,617 | 96 |
 | Sh | 355 | 32 | 62 | 8 |
-| Toml | 312 | 26 | 36 | 1 |
+| Toml | 323 | 26 | 36 | 1 |
 | Fish | 219 | 35 | 42 | 2 |
 | Makefile | 167 | 38 | 38 | 1 |
 
 ## OpenSSF Scorecard 评分
 
-总评分: **3.4 / 10**
+总评分: **3.5 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (0/10) — Found 2/30 approved changesets -- score normalized to 0
+- **Code-Review** (1/10) — Found 4/30 approved changesets -- score normalized to 1
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
@@ -41,34 +41,34 @@ x install pikaur
 
 ## 发布
 
-- **最新版本**: `1.34` (2026-09-10)
-- **最近提交**: 2026-12-29
+- **最新版本**: `1.35` (2026-12-30)
+- **最近提交**: 2026-12-30
 - **Release 含资产**: 1 个
 
 ## 流行度
 
-- **Star**: 959 · **Fork**: 103 · **开放 issue**: 677 · **贡献者**: 85
+- **Star**: 959 · **Fork**: 104 · **开放 issue**: 677 · **贡献者**: 86
 
 ## 累计统计
 
-- **发布数**: 72 · **已合并 PR**: 212 · **开放 PR**: 4 · **已关闭 issue**: 640 · **开放 issue**: 37 · **提交数**: 3270
+- **发布数**: 73 · **已合并 PR**: 213 · **开放 PR**: 4 · **已关闭 issue**: 641 · **开放 issue**: 36 · **提交数**: 3274
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 16 | 4 | 1 | 0 | 95 |
-| last60d | 2026-10-31 | 0 | 16 | 4 | 2 | 0 | 95 |
-| 90d | 2026-10-01 | 0 | 17 | 4 | 4 | 0 | 104 |
-| last180d | 2026-07-03 | 1 | 19 | 4 | 9 | 0 | 131 |
-| 360d | 2026-01-04 | 3 | 21 | 4 | 18 | 0 | 148 |
-| last720d | 2025-01-09 | 5 | 29 | 4 | 45 | 3 | 204 |
+| 30d | 2026-12-01 | 1 | 17 | 4 | 1 | 0 | 99 |
+| last60d | 2026-11-01 | 1 | 17 | 4 | 2 | 0 | 99 |
+| 90d | 2026-10-02 | 1 | 18 | 4 | 4 | 0 | 108 |
+| last180d | 2026-07-04 | 2 | 20 | 4 | 9 | 0 | 135 |
+| 360d | 2026-01-05 | 4 | 22 | 4 | 18 | 0 | 152 |
+| last720d | 2025-01-10 | 6 | 30 | 4 | 45 | 3 | 208 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [pikaur-static-v1.34.linux-x86_64.exe](https://github.com/actionless/pikaur/releases/download/1.34/pikaur-static-v1.34.linux-x86_64.exe) | 10.7 MiB | `native/linux/x64` |
+| [pikaur-static-v1.35.linux-x86_64.exe](https://github.com/actionless/pikaur/releases/download/1.35/pikaur-static-v1.35.linux-x86_64.exe) | 10.5 MiB | `native/linux/x64` |
 
 ## 改进这些数据
 
@@ -79,4 +79,4 @@ pikaur 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T06:14:02Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T06:12:40Z._
