@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/actionless/pikaur/releases/504587842",
-  "assets_url": "https://api.github.com/repos/actionless/pikaur/releases/504587842/assets",
-  "upload_url": "https://uploads.github.com/repos/actionless/pikaur/releases/504587842/assets{?name,label}",
-  "html_url": "https://github.com/actionless/pikaur/releases/tag/1.35",
-  "id": 504587842,
+  "url": "https://api.github.com/repos/actionless/pikaur/releases/505842006",
+  "assets_url": "https://api.github.com/repos/actionless/pikaur/releases/505842006/assets",
+  "upload_url": "https://uploads.github.com/repos/actionless/pikaur/releases/505842006/assets{?name,label}",
+  "html_url": "https://github.com/actionless/pikaur/releases/tag/1.35.1",
+  "id": 505842006,
   "author": {
     "login": "actionless",
     "id": 1655669,
@@ -25,22 +25,22 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOBxypns4eE2ZC",
-  "tag_name": "1.35",
+  "node_id": "RE_kwDOBxypns4eJolW",
+  "tag_name": "1.35.1",
   "target_commitish": "master",
-  "name": "",
+  "name": "🎄 Hotfix Release 1.35.1 🎄",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-30T22:19:31Z",
-  "updated_at": "2026-12-30T23:15:19Z",
-  "published_at": "2026-12-30T22:21:23Z",
+  "created_at": "2026-12-31T17:36:43Z",
+  "updated_at": "2026-12-31T21:15:31Z",
+  "published_at": "2026-12-31T21:15:31Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/actionless/pikaur/releases/assets/974624701",
-      "id": 974624701,
-      "node_id": "RA_kwDOBxypns46F5e9",
-      "name": "pikaur-static-v1.35.linux-x86_64.exe",
+      "url": "https://api.github.com/repos/actionless/pikaur/releases/assets/980252226",
+      "id": 980252226,
+      "node_id": "RA_kwDOBxypns46bXZC",
+      "name": "pikaur-static-v1.35.1.linux-x86_64.exe",
       "label": null,
       "uploader": {
         "login": "actionless",
@@ -65,27 +65,15 @@
       },
       "content_type": "application/x-msdownload",
       "state": "uploaded",
-      "size": 11057952,
-      "digest": "sha256:34e8b0a3352affd168a01e9c0951c0e830e1286dec770d842e5a3f3ca1e06328",
-      "download_count": 0,
-      "created_at": "2026-12-30T23:15:16Z",
-      "updated_at": "2026-12-30T23:15:19Z",
-      "browser_download_url": "https://github.com/actionless/pikaur/releases/download/1.35/pikaur-static-v1.35.linux-x86_64.exe"
+      "size": 11062048,
+      "digest": "sha256:20f0a95739fa4cff6d51f3dc0a49e223a8c5d00aac2ca34a96d7e14abe1bcd04",
+      "download_count": 2,
+      "created_at": "2026-12-31T21:15:24Z",
+      "updated_at": "2026-12-31T21:15:28Z",
+      "browser_download_url": "https://github.com/actionless/pikaur/releases/download/1.35.1/pikaur-static-v1.35.1.linux-x86_64.exe"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/actionless/pikaur/tarball/1.35",
-  "zipball_url": "https://api.github.com/repos/actionless/pikaur/zipball/1.35",
-  "body": "",
-  "reactions": {
-    "url": "https://api.github.com/repos/actionless/pikaur/releases/504587842/reactions",
-    "total_count": 1,
-    "+1": 0,
-    "-1": 0,
-    "laugh": 0,
-    "hooray": 1,
-    "confused": 0,
-    "heart": 0,
-    "rocket": 0,
-    "eyes": 0
-  }
+  "tarball_url": "https://api.github.com/repos/actionless/pikaur/tarball/1.35.1",
+  "zipball_url": "https://api.github.com/repos/actionless/pikaur/zipball/1.35.1",
+  "body": ""
 }
